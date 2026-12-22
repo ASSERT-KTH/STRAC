@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: STRAC
+repository-code: https://github.com/ASSERT-KTH/STRAC
+authors:
+- family-names: Cabrera Arteaga
+  given-names: Javier
+- family-names: Monperrus
+  given-names: Martin
+- family-names: Baudry
+  given-names: Benoit
+preferred-citation:
+  type: conference-paper
+  title: Scalable comparison of JavaScript V8 bytecode traces
+  authors:
+  - family-names: Cabrera Arteaga
+    given-names: Javier
+  - family-names: Monperrus
+    given-names: Martin
+  - family-names: Baudry
+    given-names: Benoit
+  year: 2019
+  collection-title: Proceedings of the 11th ACM SIGPLAN International Workshop on Virtual Machines and Intermediate Languages, VMIL@SPLASH
+  doi: 10.1145/3358504.3361228
+  url: https://arxiv.org/abs/1910.03478
+  identifiers:
+  - type: other
+    value: arXiv:1910.03478
